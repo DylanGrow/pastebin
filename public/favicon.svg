@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <rect width="32" height="32" rx="6" fill="#0a0e0a"/>
+  <rect x="4" y="4" width="24" height="24" rx="4" fill="none" stroke="#5cba4a" stroke-width="1.5"/>
+  <!-- Terminal prompt > -->
+  <text x="6" y="20" font-family="monospace" font-size="14" fill="#5cba4a" font-weight="bold">&gt;_</text>
+</svg>

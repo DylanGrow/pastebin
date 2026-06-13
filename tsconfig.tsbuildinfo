@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/CreatePaste.tsx","./src/components/Header.tsx","./src/components/History.tsx","./src/components/Toast.tsx","./src/components/ViewPaste.tsx","./src/lib/highlight.ts","./src/lib/store.ts","./src/types/index.ts"],"version":"6.0.3"}

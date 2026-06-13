@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /
+
+# Block paste contents from being indexed — only the shell is public
+User-agent: *
+Allow: /$
+Disallow: /paste/
+
+Sitemap: https://dylangrow.github.io/pastepad/sitemap.xml

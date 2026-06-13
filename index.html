@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary SEO -->
+    <title>PastePad — Secure Text Sharing</title>
+    <meta name="description" content="PastePad is a secure, privacy-first text sharing tool. Share code, notes, and text snippets instantly — no tracking, no ads, no accounts required." />
+    <meta name="keywords" content="pastebin, text sharing, code snippet, secure paste, privacy, no tracking" />
+    <meta name="author" content="PastePad" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://dylangrow.github.io/pastepad/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type"        content="website" />
+    <meta property="og:url"         content="https://dylangrow.github.io/pastepad/" />
+    <meta property="og:title"       content="PastePad — Secure Text Sharing" />
+    <meta property="og:description" content="Share code and text snippets securely. No ads, no tracking, no accounts." />
+    <meta property="og:image"       content="https://dylangrow.github.io/pastepad/og.png" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card"        content="summary_large_image" />
+    <meta name="twitter:title"       content="PastePad — Secure Text Sharing" />
+    <meta name="twitter:description" content="Share code and text snippets securely. No ads, no tracking, no accounts." />
+    <meta name="twitter:image"       content="https://dylangrow.github.io/pastepad/og.png" />
+
+    <!-- PWA -->
+    <meta name="theme-color" content="#5cba4a" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="PastePad" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+
+    <!-- Favicons — all inline SVG-based, no remote assets -->
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+
+    <!-- CSP — government-grade: no inline styles promoted, no remote scripts/fonts/images -->
+    <!-- Note: script-src 'self' set; Vite injects hashes for any inline scripts at build time -->
+    <meta http-equiv="Content-Security-Policy"
+          content="default-src 'self';
+                   script-src 'self';
+                   style-src 'self' 'unsafe-inline';
+                   img-src 'self' data:;
+                   font-src 'self';
+                   connect-src 'self';
+                   frame-src 'none';
+                   object-src 'none';
+                   base-uri 'self';
+                   form-action 'self';" />
+    <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+    <meta http-equiv="X-Frame-Options" content="DENY" />
+    <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin" />
+    <meta http-equiv="Permissions-Policy" content="geolocation=(), camera=(), microphone=(), payment=(), usb=()" />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/main.tsx"></script>
+    <!-- Noscript fallback -->
+    <noscript>
+      <style>body { background:#0a0e0a; color:#d4e8d0; font-family:monospace; display:flex; align-items:center; justify-content:center; height:100vh; margin:0; }</style>
+      <p style="text-align:center">PastePad requires JavaScript to run. Please enable it in your browser.</p>
+    </noscript>
+  </body>
+</html>
